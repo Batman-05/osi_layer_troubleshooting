@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -73,3 +74,7 @@ export default defineConfig([
   },
 ])
 ```
+=======
+# osi_layer_troubleshooting
+SPA that helps IT staff understand who owns what aspect of the OSI layer. Assign responsibility based on your IT teams breakdown.
+>>>>>>> 8542d61d6fa89d548e839684019c392ac7073c60
